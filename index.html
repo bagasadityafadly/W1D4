@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Input Penjualan</title>
+</head>
+
+<main style="padding: 20px; width: 900px; margin: auto;">
+<body style="margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif;">
+    <header style="background: rgb(250, 167, 181); color: white; padding: 20px; text-align: center;">
+        <h1>Pembelian Barang Ruang Jastip</h1>
+        <h3><i>Silahkan isi form berikut untuk melakukan pemesanan</i></h3>
+        <nav>
+            <a href="#infocust" style="text-decoration: none;color: white;;">Info Pelanggan</a>
+            <span style="margin-left: 10px;margin-right: 10px;">|</span>
+            <a href="#infoprod" style="text-decoration: none;color: white;">Info Produk</a>
+            <span style="margin-left: 10px;margin-right: 10px;">|</span>
+            <a href="#delivery" style="text-decoration: none;color: white;">Pengiriman Produk</a>
+            <span style="margin-left: 10px;margin-right: 10px;">|</span>
+            <a href="#additional-info" style="text-decoration: none;color: white;">Tambahan Informasi</a>
+        </nav>
+
+    </header>
+    <main style="padding: 20px;">
+        <form>
+            <section id="infocust" style="margin-bottom: 20px;">
+                <fieldset style="padding: 20px;">
+                    <legend><strong>Informasi Pelanggan</strong></legend>
+                    <label for="customer-name">Nama:</label>
+                    <input type="text" id="customer-name" name="customer-name" required placeholder="Nama Anda"><br><br>
+
+                    <label for="customer-email">Email:</label>
+                    <input type="email" id="customer-email" name="customer-email" required placeholder="Email Anda"><br><br>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required placeholder="Password Anda"><br><br>
+
+                    <label for="buy-date">Tanggal Pembelian:</label>
+                    <input type="date" id="buy-date" name="buy-date" required><br><br>
+
+                    <label for="customer-phone">No. Telepon:</label>
+                    <input type="tel" id="customer-phone" name="customer-phone" required placeholder="No. Telepon Anda"><br><br>
+
+                </fieldset>
+            </section>
+
+            <section id="infoprod" style="margin-bottom: 20px;">
+                <fieldset style="padding: 20px;">
+                    <legend>Informasi Produk</legend>
+                    <label for="product-name">No. Produk:</label>
+                    <input type="text" id="product-number" name="product-number" required placeholder="No. Produk"><br><br>
+
+                    <label for="product-quantity">Jumlah:</label>
+                    <input type="number" id="product-quantity" name="product-quantity" required placeholder="Jumlah Produk"><br><br>
+
+                    <label>Jenis Produk:</label><br><br>
+                    <input type="radio" id="product-type" name="product-type" value="cloth" required>
+                    <label for="top">Pakaian</label><br><br>
+                    <input type="radio" id="product-type" name="product-type" value="parfume" required>
+                    <label for="bottom">Parfum</label><br> <br>
+                    <input type="radio" id="other" name="product-type" value="other" required>
+                    <label for="other">Lainnya:</label><input type="text" id="other" name="other" required placeholder="Sebutkan"><br><br>
+
+                    <label for="photo">Foto Produk:</label><br>
+                    <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+                </fieldset>
+            </section>
+
+            <section id="delivery" style="margin-bottom: 20px;">
+                <fieldset style="padding: 20px;">
+                    <legend>Pengiriman Produk</legend>
+
+                    <label for="program">Program Pengiriman:</label><br>
+                    <select id="program" name="program" required>
+                        <option value="" disabled selected>- Pilih Program -</option>
+                        <option value="reguler">Reguler</option>
+                        <option value="express">Ekspres</option>
+                        <option value="same-day">Sameday</option>
+                    </select><br><br>
+
+                    <label>Jenis Pengemasan Produk</label><br><br>
+                    <input type="checkbox" id="normal" name="normal" value="yes" checked>
+                    <label for="normal">Normal</label><br>
+                    <input type="checkbox" id="gift-wrap" name="gift-wrap" value="yes">
+                    <label for="gift-wrap">Kado</label><br>
+                    <input type="checkbox" id="exclusif" name="exclusif" value="yes">
+                    <label for="exclusif">Ekslusif</label><br>
+                    <input type="checkbox" id="other" name="other-delivery" value="yes">
+                    <label for="other">Lainnya: </label><input type="text" id ="other-delivery" name ="other-delivery" placeholder ="Sebutkan.."><br><br>
+                </fieldset>
+            </section>
+
+            <section id="additional-info" style="margin-bottom: 20px;">
+                <fieldset style="padding: 20px;">
+                    <legend>Tambahan</legend>
+                    <label for="additional-info">Catatan:</label><br>
+                    <textarea id="additional-info" name="additional-info" rows="5" cols="100" placeholder="Masukkan catatan tambahan di sini..."></textarea><br><br>
+                </fieldset>
+            </section>
+            <br>
+            <input type="submit" value="Submit" style="background-color: rgb(250, 167, 181); color: white; padding: 10px 20px;">
+            <input type="reset" value="Reset" style="background-color: rgb(250, 167, 181); color: white; padding: 10px 20px;">
+    
+        </form>
+    </main>
+</body>
+</html>
